@@ -1,4 +1,4 @@
-module github.com/DB_tool/DB
+module github.com/Men328/DB_tool
 
 go 1.25.3
 

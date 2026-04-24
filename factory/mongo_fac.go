@@ -1,6 +1,6 @@
 package factory
 
-import "github.com/DB_tool/DB/mongo"
+import "github.com/Men328/DB_tool/mongo"
 
 func NewMongo(cfg mongo.Config) (*mongo.Client, error) {
     return mongo.New(cfg)

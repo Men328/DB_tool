@@ -3,8 +3,8 @@ package factory
 import (
     "errors"
 
-    "github.com/DB_tool/DB/mysql"
-    "github.com/DB_tool/DB/sqldb"
+    "github.com/Men328/DB_tool/mysql"
+    "github.com/Men328/DB_tool/sqldb"
 )
 
 type SQLConfig struct {

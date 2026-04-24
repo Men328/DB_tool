@@ -7,7 +7,7 @@ import (
 	"time"
 
 	_ "github.com/go-sql-driver/mysql"
-	"github.com/DB_tool/DB/sqldb"
+	"github.com/Men328/DB_tool/sqldb"
 )
 
 type Client struct {
